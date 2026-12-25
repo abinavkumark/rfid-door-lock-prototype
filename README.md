@@ -7,6 +7,7 @@ The system uses an Arduino Uno as its main controller. Two push buttons represen
 ## Circuit Simulation
 
 ![RFID Door Lock Circuit](simulation/rfidcircuit.png)
+![RFID Door Lock Simulation](simulation/rfidsemantic.png)
 
 ## Components
 
