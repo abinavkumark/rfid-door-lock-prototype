@@ -4,6 +4,10 @@ This project is an Arduino-based door lock prototype developed and simulated usi
 
 The system uses an Arduino Uno as its main controller. Two push buttons represent successful and unsuccessful authentication outcomes. A 16×2 LCD displays the system status, while red and green LEDs provide visual feedback. The motor output is activated when successful authentication is simulated.
 
+## Circuit Simulation
+
+![RFID Door Lock Circuit](simulation/rfid.png)
+
 ## Components
 
 - Arduino Uno
